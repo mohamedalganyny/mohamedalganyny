@@ -45,7 +45,7 @@ MRCS mock exams and medical courses for doctors, built on an LMS base that I ext
 **Data:** PostgreSQL · MySQL · SQL · Drizzle · Supabase · Redis
 **Infra & delivery:** Docker · GitHub Actions · VPS (Hostinger, DigitalOcean) · Vercel · Cloudflare · Caddy
 **Automation & AI:** n8n · Claude / OpenAI / OpenRouter APIs · AI agents & coding assistants · WhatsApp & Meta APIs
-**Product:** specs & PRDs · build plans · user research with clinic staff · Google Project Management certificate
+**Product:** specs & PRDs · build plans · user research with clinic staff · Google Project Management program (Coursera)
  
 ## ⚙️ How I work
 - **Spec first.** Every product starts with a written technical spec, data model and phased build plan.
